@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="72" viewBox="0 0 270 72">
+  <title>LUMO - студия дизайна интерьера</title>
+  <g transform="translate(2 7)" stroke="#34352F" stroke-width="2.2">
+    <rect x="0" y="0" width="54" height="54" fill="none"/>
+    <path d="M27 0V54M0 27H27" fill="none"/>
+    <path d="M29 0H54V13.5A12.5 12.5 0 0 1 29 13.5Z" fill="#C5A77E" stroke="none"/>
+    <path d="M0 29H25V54H0Z" fill="#D9D0C5" stroke="none"/>
+    <path d="M29 54V41.5A12.5 12.5 0 0 1 54 41.5V54Z" fill="#626653" stroke="none"/>
+    <circle cx="14" cy="27" r="3.5" fill="#34352F" stroke="none"/>
+  </g>
+  <text x="72" y="39" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="400" letter-spacing="5" fill="#34352F">LUMO</text>
+  <text x="74" y="56" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="2" fill="#34352F">СТУДИЯ ДИЗАЙНА ИНТЕРЬЕРА</text>
+</svg>
